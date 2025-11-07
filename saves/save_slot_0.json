@@ -1,0 +1,46 @@
+{
+  "version": "1.0.0",
+  "save_time": 1762536668.9115891,
+  "money": 1000.0,
+  "gems": 0,
+  "research_points": 0.0,
+  "prestige_points": 0,
+  "lifetime_money": 0.0,
+  "crypto_wallets": {
+    "bitcoin": 0.0,
+    "ethereum": 0.0,
+    "litecoin": 0.0,
+    "dogecoin": 0.0
+  },
+  "buildings": [],
+  "connections": [],
+  "unlocked_techs": [
+    "basic_networking"
+  ],
+  "unlocked_buildings": [],
+  "unlocked_crypto": [
+    "bitcoin"
+  ],
+  "global_upgrades": {},
+  "prestige_upgrades": {},
+  "gem_upgrades": {},
+  "completed_challenges_today": [],
+  "completed_challenges_week": [],
+  "challenge_reset_day": "2025-11-07",
+  "challenge_reset_week": 45,
+  "total_buildings_built": 0,
+  "total_files_processed": 0,
+  "total_connections_made": 0,
+  "total_crypto_sold": 0.0,
+  "perfect_sells": 0,
+  "playtime": 0.0,
+  "prestige_count": 0,
+  "total_money_collected": 0.0,
+  "master_volume": 1.0,
+  "sfx_volume": 1.0,
+  "music_volume": 0.5,
+  "camera_x": 0,
+  "camera_y": 0,
+  "camera_zoom": 1.0,
+  "save_slot": 0
+}
